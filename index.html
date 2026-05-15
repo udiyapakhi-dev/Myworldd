@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pakhi ✦</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+overflow:hidden;
+font-family:'Manrope',sans-serif;
+background:#f8f5f2;
+}
+
+/* pages */
+
+.page{
+position:absolute;
+width:100%;
+height:100vh;
+display:none;
+justify-content:center;
+align-items:center;
+padding:24px;
+overflow:hidden;
+background-size:cover;
+background-position:center;
+animation:fade .8s ease;
+}
+
+.active{
+display:flex;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(18px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* backgrounds */
+
+.page1{
+background:
+linear-gradient(rgba(248,245,242,.80),rgba(248,245,242,.80)),
+url('https://images.unsplash.com/photo-1511988617509-a57c8a288659?q=80&w=1200&auto=format&fit=crop');
+}
+
+.page2{
+background:
+linear-gradient(rgba(247,240,255,.82),rgba(247,240,255,.82)),
+url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop');
+}
+
+.page3{
+background:
+linear-gradient(rgba(255,248,240,.82),rgba(255,248,240,.82)),
+url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop');
+}
+
+.page4{
+background:
+linear-gradient(rgba(241,247,255,.82),rgba(241,247,255,.82)),
+url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop');
+}
+
+.page5{
+background:
+linear-gradient(rgba(247,244,238,.84),rgba(247,244,238,.84)),
+url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop');
+}
+
+.page6{
+background:
+linear-gradient(rgba(243,238,255,.84),rgba(243,238,255,.84)),
+url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop');
+}
+
+/* card */
+
+.card{
+width:100%;
+max-width:390px;
+padding:36px 30px;
+border-radius:34px;
+background:rgba(255,255,255,.38);
+backdrop-filter:blur(16px);
+border:1px solid rgba(255,255,255,.5);
+box-shadow:0 10px 40px rgba(0,0,0,.07);
+text-align:center;
+}
+
+/* profile */
+
+.profile{
+width:112px;
+height:112px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:20px;
+border:3px solid rgba(255,255,255,.9);
+}
+
+/* heading */
+
+h1{
+font-family:'Cormorant Garamond',serif;
+font-size:56px;
+font-weight:600;
+color:#3f3a52;
+margin-bottom:12px;
+line-height:1;
+}
+
+/* text */
+
+p{
+font-size:15px;
+line-height:1.9;
+color:#565264;
+margin-bottom:20px;
+}
+
+/* line */
+
+.line{
+width:50px;
+height:1px;
+background:#8d99ae;
+margin:18px auto;
+opacity:.5;
+}
+
+/* tags */
+
+.tags{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+margin-bottom:24px;
+}
+
+.tag{
+padding:10px 15px;
+border-radius:30px;
+background:rgba(255,255,255,.72);
+font-size:12px;
+letter-spacing:.4px;
+color:#4f4a63;
+}
+
+/* button */
+
+button{
+padding:13px 24px;
+border:none;
+border-radius:30px;
+background:#ffffff;
+font-size:14px;
+font-weight:700;
+letter-spacing:.3px;
+color:#433b5c;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 6px 20px rgba(0,0,0,.06);
+}
+
+button:hover{
+transform:translateY(-2px);
+}
+
+/* quote */
+
+.quote{
+font-family:'Cormorant Garamond',serif;
+font-size:36px;
+line-height:1.5;
+color:#3f3a52;
+margin-top:10px;
+}
+
+/* sketch box */
+
+.sketch{
+background:rgba(255,255,255,.72);
+padding:16px;
+border-radius:22px;
+font-size:13px;
+line-height:1.8;
+color:#565264;
+margin-bottom:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<div class="page page1 active" id="page1">
+
+<div class="card">
+
+<h1>Pakhi ✦</h1>
+
+<div class="line"></div>
+
+<p>
+a may 6 2011 born girl with soft thoughts,
+pretty playlists and a gallery
+full of tiny memories.
+</p>
+
+<div class="tags">
+
+<div class="tag">pastel aesthetics</div>
+<div class="tag">late night songs</div>
+<div class="tag">moon pictures</div>
+
+</div>
+
+<button onclick="show(2)">
+enter my world
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page page2" id="page2">
+
+<div class="card">
+
+<h1>my vibe</h1>
+
+<div class="line"></div>
+
+<p>
+i romanticize little things —
+sunsets,random shots,
+soft conversations,
+dreamy songs like jeena jeena,bolna and much more
+and moments that stay forever.
+</p>
+
+<div class="tags">
+
+<div class="tag">music </div>
+<div class="tag">soft soul</div>
+<div class="tag">dreamy</div>
+</div>
+<button onclick="show(3)">
+next
+</button>
+</div>
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page page3" id="page3">
+
+<div class="card">
+
+<h1>little things</h1>
+
+<div class="line"></div>
+
+<p>
+sunflowers, sketching,dancing, singing,
+basketball , cricket ,spiderman,
+kinder joy surprises
+and tiny happy moments
+make me emotional in the best way.
+</p>
+
+<div class="tags">
+
+<div class="tag">sunflowers</div>
+<div class="tag">sketching</div>
+<div class="tag">basketball</div>
+<div class="tag">kinder joy</div>
+
+</div>
+
+<button onclick="show(4)">
+continue
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 4 -->
+
+<div class="page page4" id="page4">
+
+<div class="card">
+
+<h1>coding</h1>
+
+<div class="line"></div>
+
+<p>
+i love creating aesthetic websites
+with soft colors,
+smooth animations
+and emotional vibes.
+</p>
+
+<div class="sketch">
+
+dream • code • create ✦
+
+</div>
+
+<button onclick="show(5)">
+next..
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 5 -->
+
+<div class="page page5" id="page5">
+
+<div class="card">
+
+<h1>I am..</h1>
+
+<div class="line"></div>
+
+<div class="quote">
+
+made of music,<br>
+memories,<br>
+sunflowers,<br>
+late night thoughts<br>
+and tiny beautiful things.
+
+</div>
+
+
+
+<button onclick="show(6)">
+one last thing
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 6 -->
+
+<div class="page page6" id="page6">
+
+<div class="card">
+
+<h1>one last thing</h1>
+
+<div class="line"></div>
+
+<p style="font-size:16px; line-height:2;">
+
+i made this website by my own ✦<br><br>
+
+every page, colour and vibe
+was created by me with love,
+late night creativity
+and a lot of random ideas ♡<br><br>
+
+if anyone wants
+a similar aesthetic website,
+dm ♡.
+
+</p>
+<p style="margin-top:22px;">
+thank you for visiting my little world ✦
+</p>
+
+<div class="tags">
+
+<div class="tag">custom websites</div>
+<div class="tag">paid codes</div>
+<div class="tag">made by pakhi</div>
+
+</div>
+
+<button onclick="show(1)">
+replay..♡
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function show(n){
+
+document.querySelectorAll(".page")
+.forEach(p=>p.classList.remove("active"));
+
+document.getElementById("page"+n)
+.classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
